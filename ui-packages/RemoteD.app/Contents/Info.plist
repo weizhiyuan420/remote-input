@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>RemoteD</string>
+    <key>CFBundleDisplayName</key><string>RemoteD</string>
+    <key>CFBundleIdentifier</key><string>com.remoted.gui</string>
+    <key>CFBundleVersion</key><string>1.0.0</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleExecutable</key><string>RemoteD</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>RemoteD</string>
+    <key>LSMinimumSystemVersion</key><string>11.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSAccessibilityUsageDescription</key><string>RemoteD 需要辅助功能权限来监听并转发鼠标键盘到被控端</string>
+    <key>NSInputMonitoringUsageDescription</key><string>RemoteD 需要输入监控权限来监听鼠标键盘</string>
+</dict>
+</plist>

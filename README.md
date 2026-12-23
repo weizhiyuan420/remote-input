@@ -7,6 +7,8 @@
 - **协议**：TCP 47820，二进制帧，密码握手（HMAC-SHA256），支持剪贴板同步、文件传输
 - **发现**：mDNS `_remoted._tcp`，同一局域网自动发现设备，也可手动填写 IP
 
+![RemoteD macOS 控制端](docs/images/remoted-macos.png)
+
 ## 下载（v1.0.0）
 
 | 平台 | 文件 | 说明 |
